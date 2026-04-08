@@ -1,0 +1,124 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+  width: 100%;
+}
+
+body {
+  background: #f5f7fb;
+  font-family: Arial, sans-serif;
+  color: #111827;
+}
+
+.app {
+  padding: 32px;
+}
+
+.topbar {
+  margin-bottom: 24px;
+}
+
+.topbar h1 {
+  font-size: 2.25rem;
+  margin: 0 0 8px 0;
+}
+
+.topbar p {
+  margin: 0;
+  color: #6b7280;
+}
+
+.task-form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.task-form input {
+  flex: 1;
+  padding: 14px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 14px;
+  font-size: 1rem;
+  background: white;
+}
+
+.task-form button {
+  border: none;
+  border-radius: 14px;
+  padding: 14px 22px;
+  background: #111827;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.task-form button:hover {
+  opacity: 0.92;
+}
+
+.status-message {
+  color: #6b7280;
+  margin-top: 12px;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.column {
+  background: #e9eef6;
+  border-radius: 18px;
+  padding: 16px;
+  min-height: 430px;
+  transition: background 0.2s ease;
+}
+
+.column h2 {
+  font-size: 1rem;
+  margin: 0 0 14px 0;
+}
+
+.card {
+  background: white;
+  border-radius: 16px;
+  padding: 14px;
+  margin-bottom: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  cursor: grab;
+}
+
+.card h3 {
+  margin: 0;
+  font-size: 0.98rem;
+}
+
+.card button {
+  margin-top: 10px;
+  border: none;
+  background: #111827;
+  color: white;
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.card button:hover {
+  opacity: 0.92;
+}
+
+.drag-over {
+  background: #dde7f5;
+}
+
+.dragging {
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.16);
+}
